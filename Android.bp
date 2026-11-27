@@ -5200,64 +5200,6 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
-    name: "libFace3DTA",
-    owner: "motorola",
-    strip: {
-        none: true,
-    },
-    target: {
-        android_arm64: {
-            srcs: [
-                "proprietary/vendor/lib64/libFace3DTA.so",
-            ],
-            shared_libs: [
-                "liblog",
-                "libutils",
-                "libQSEEComAPI",
-                "libcutils",
-                "libc++",
-                "libc",
-                "libm",
-                "libdl",
-            ],
-        },
-    },
-    compile_multilib: "64",
-    prefer: true,
-    soc_specific: true,
-}
-
-cc_prebuilt_library_shared {
-    name: "libFace3D_hlos",
-    owner: "motorola",
-    strip: {
-        none: true,
-    },
-    target: {
-        android_arm64: {
-            srcs: [
-                "proprietary/vendor/lib64/libFace3D_hlos.so",
-            ],
-            shared_libs: [
-                "libFace3DTA",
-                "libQ6MSFR_manager_stub",
-                "libscveCommon_stub",
-                "liblog",
-                "libcdsprpc",
-                "libutils",
-                "libc++",
-                "libc",
-                "libm",
-                "libdl",
-            ],
-        },
-    },
-    compile_multilib: "64",
-    prefer: true,
-    soc_specific: true,
-}
-
-cc_prebuilt_library_shared {
     name: "libPlatformValidatorShared",
     owner: "motorola",
     strip: {
@@ -5273,31 +5215,6 @@ cc_prebuilt_library_shared {
                 "libdl",
                 "libm",
                 "libc",
-            ],
-        },
-    },
-    compile_multilib: "64",
-    prefer: true,
-    soc_specific: true,
-}
-
-cc_prebuilt_library_shared {
-    name: "libQ6MSFR_manager_stub",
-    owner: "motorola",
-    strip: {
-        none: true,
-    },
-    target: {
-        android_arm64: {
-            srcs: [
-                "proprietary/vendor/lib64/libQ6MSFR_manager_stub.so",
-            ],
-            shared_libs: [
-                "libcdsprpc",
-                "libc++",
-                "libc",
-                "libm",
-                "libdl",
             ],
         },
     },
@@ -6654,41 +6571,6 @@ cc_prebuilt_library_shared {
             shared_libs: [
                 "liblog",
                 "libcdsprpc",
-                "libc++",
-                "libc",
-                "libm",
-                "libdl",
-            ],
-        },
-    },
-    compile_multilib: "64",
-    prefer: true,
-    soc_specific: true,
-}
-
-cc_prebuilt_library_shared {
-    name: "libface3d_dev",
-    owner: "motorola",
-    strip: {
-        none: true,
-    },
-    target: {
-        android_arm64: {
-            srcs: [
-                "proprietary/vendor/lib64/libface3d_dev.so",
-            ],
-            shared_libs: [
-                "libutils",
-                "libbinder",
-                "liblog",
-                "libcutils",
-                "libui",
-                "libbase",
-                "libdmabufheap",
-                "libvmmem",
-                "libFace3D_hlos",
-                "libFace3DTA",
-                "libQ6MSFR_manager_stub",
                 "libc++",
                 "libc",
                 "libm",

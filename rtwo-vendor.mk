@@ -3607,10 +3607,7 @@ PRODUCT_PACKAGES += \
     com.qti.chi.override \
     fingerprint.goodix \
     libAncHumanSegFigureFusion \
-    libFace3DTA \
-    libFace3D_hlos \
     libPlatformValidatorShared \
-    libQ6MSFR_manager_stub \
     libSNPE \
     libSnpeHtpPrepare \
     libSnpeHtpV73Stub \
@@ -3656,7 +3653,6 @@ PRODUCT_PACKAGES += \
     libcud_model_raw \
     libdlrmsc \
     libeye_tracking_dsp_sample_stub \
-    libface3d_dev \
     libfcell \
     libgf_hal \
     libhdr10plus \
