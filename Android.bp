@@ -8583,3 +8583,28 @@ sh_binary {
     filename: "motsettings",
     system_ext_specific: true,
 }
+
+cc_prebuilt_library_shared {
+    name: "libarcsoft_faceid",
+    owner: "motorola",
+    strip: {
+        none: true,
+    },
+    target: {
+        android_arm64: {
+            srcs: [
+                "proprietary/vendor/lib64/libarcsoft_faceid.so",
+            ],
+            shared_libs: [
+                "libmpbase",
+                "liblog",
+                "libc",
+                "libm",
+                "libdl",
+            ],
+        },
+    },
+    compile_multilib: "64",
+    prefer: true,
+    soc_specific: true,
+}

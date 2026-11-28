@@ -3617,6 +3617,7 @@ PRODUCT_PACKAGES += \
     libanc_supervq \
     libancbase_rt_fusion \
     libarcsoft_chi_utils \
+    libarcsoft_faceid \
     libarcsoft_hdr_detection \
     libarcsoft_high_dynamic_range_v4 \
     libarcsoft_hpobjecttracking \
